@@ -26,7 +26,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "tsc --noEmit",
     "prepublishOnly": "npm test && npm run build"
   },
